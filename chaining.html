@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+
+<body>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque atque vitae magnam fuga rerum adipisci ex itaque
+        tempore dicta ut amet magni, necessitatibus ipsum eum quo. Eius adipisci impedit corporis? </p>
+    <p id="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni voluptatum nesciunt distinctio,
+        repellat, porro facilis eius optio sapiente quis eaque illo fugit eveniet consequuntur laborum obcaecati, animi
+        aspernatur dolores atque.</p>
+    
+    <button>Click me</button>
+</body>
+<script>
+    $(document).ready(function () {
+
+        $("button").click(function () {
+            $("#para").css("color","red").slideUp(2000).slideDown(2000).slideUp(2000);
+        })
+    })
+</script>
+
+</html>

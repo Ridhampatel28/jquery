@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+
+<body>
+    <div id="box1" style="width:80px;height:80px;display:none;background-color:red;"></div>
+    <div id="box2" style="width:80px;height:80px;display:none;background-color:blue;"></div>
+    <div id="box3" style="width:80px;height:80px;display:none;background-color:green;"></div>
+    <button id="btn1">CLick Me 1</button>
+ 
+</body>
+<script>
+    $(document).ready(function () {
+        $("#btn1").click(function(){
+            $("#box1").slideDown(1000);
+            $("#box2").slideDown(2000);
+            $("#box3").slideDown(3000);
+            //$("#box1").slideUp();
+            //$("#box2").slideUp("slow");
+            //$("#box3").slideUp(3000);
+        })
+        
+    })
+</script>
+
+</html>
+
+<!-- slideDown()
+slideUp()
+slideToggle() -->

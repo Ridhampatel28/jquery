@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+<body>
+    
+    <button id="start">Start Animation</button>
+    <button id="stop">Stop and Clear Queue</button>
+    <div id="box" style="width:100px;height:100px;background:red;position:relative"></div>
+    
+    <script>
+      $("#start").click(function() {
+        $("#box").animate({ left: "+=200px" }, 2000)
+               .animate({ top: "+=200px" }, 2000);
+      });
+      $("#stop").click(function() {
+        $("#box").stop(true);
+      });
+    </script>
+    
+</html>
+

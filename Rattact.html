@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Detach Example</title>
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+<body>
+    <div id="box">
+        <p>This is a removable paragraph.</p>
+        <button id="detachBtn">Detach Paragraph</button>
+        <button id="reattachBtn">Reattach Paragraph</button>
+    </div>
+    <script>
+        $(document).ready(function(){
+            let detachedElement;
+
+            $("#detachBtn").click(function(){
+                detachedElement = $("#box p").detach();  
+            });
+
+            $("#reattachBtn").click(function(){
+                $("#box").append(detachedElement); 
+            });
+        });
+    </script>
+</body>
+</html>
+REATTATCH

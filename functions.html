@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+
+<body>
+    <ul >
+        <li style="background-color: aqua;"><a href="#" class="btn">Home</a></li>
+        <li style="background-color: aqua;"><a class="btn">contact</a></li>
+    </ul>
+    <p style="display: none;">hello js</p>
+    <p class="intro">Welcome</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque atque vitae magnam fuga rerum adipisci ex itaque
+        tempore dicta ut amet magni, necessitatibus ipsum eum quo. Eius adipisci impedit corporis? </p>
+        <p id="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni voluptatum nesciunt distinctio, repellat, porro facilis eius optio sapiente quis eaque illo fugit eveniet consequuntur laborum obcaecati, animi aspernatur dolores atque.</p>
+        <div class="box"></div>
+        <button>Click me</button>
+</body>
+<script> 
+    $(document).ready(function () {
+        $("p").click(function () {
+            $("p").hide();
+        })
+        $("#para").click(function () {
+            $("#para").hide();
+        })
+        $("button").click(function(){
+
+            $("p.intro").hide();
+            $("p:first").slideDown(2000)
+            $("[href]").slideUp(2000)
+            $("ul li:first").slideUp(3000)
+            $("a[target='contact']").hide()
+            $(".box").css({
+                "background-color":"red",
+                "width":"200px",
+                "height":"200px"
+            })
+        })
+    })
+</script>
+
+</html>
+<!-- 
+$("*")	                    Selects all elements	
+$(this)	                    Selects the current HTML element	
+$("p.intro")	            Selects all <p> elements with class="intro"	
+$("p:first")	            Selects the first <p> element	
+$("ul li:first")	        Selects the first <li> element of the first <ul>	
+$("ul li:first-child")	    Selects the first <li> element of every <ul>	
+$("[href]")	                Selects all elements with an href attribute	
+$("a[target='_blank']")	    Selects all <a> elements with a target attribute value equal to "_blank"	
+$("a[target!='_blank']")	Selects all <a> elements with a target attribute value NOT equal to "_blank"	
+$(":button")	            Selects all <button> elements and <input> elements of type="button"	
+$("tr:even")	            Selects all even <tr> elements	
+$("tr:odd")	                Selects all odd <tr> elements -->

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Traversing - Descendants</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h2>Main Heading</h2>
+        <p>First paragraph in the container.</p>
+        <div class="sub-container">
+            <h3>Sub Heading</h3>
+            <p>Paragraph inside the sub-container.</p>
+            <p>Another paragraph inside the sub-container.</p>
+        </div>
+        <p>Second paragraph in the container.</p>
+    </div>
+
+    <button id="highlight-children">Highlight Direct Children</button>
+    <button id="highlight-paragraphs">Highlight All Paragraphs</button>
+
+    <script>
+        $(document).ready(function() {
+            // Highlight direct children of #container
+            $('#highlight-children').click(function() {
+                $('#container').children().addClass('highlight');
+            });
+
+            // Highlight all paragraphs inside #container
+            $('#highlight-paragraphs').click(function() {
+                $('#container').find('p').toggleClass('highlight');
+            });
+        });
+    </script>
+</body>
+</html>
+

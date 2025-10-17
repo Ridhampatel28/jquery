@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Dimension Methods</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+     <div id="box" style="width: 200px; height: 100px; padding: 10px; border: 5px solid black; margin: 20px;">Hello!
+    </div> 
+    <button id="getInnerDimensions">Get Inner Dimensions</button>
+    <script>
+        $(document).ready(function () {
+            $("#getInnerDimensions").click(function () {
+                alert("Inner Width: " + $("body").innerWidth() + "px, Inner Height: " + $("body").innerHeight() + "px");
+            });
+        });
+    </script>
+</body>
+
+</html> 

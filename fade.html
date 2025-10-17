@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+</head>
+
+<body>
+    <div id="box1" style="width:80px;height:80px;display:block;background-color:red;"></div>
+    <div id="box2" style="width:80px;height:80px;display:block;background-color:blue;"></div>
+    <div id="box3" style="width:80px;height:80px;display:block;background-color:green;"></div>
+    <button>CLick Me</button>
+   
+</body>
+<script>
+    $(document).ready(function () {
+        
+        $("button").click(function(){
+            $("#box1").fadeOut(3000);
+            $("#box2").fadeOut();
+            $("#box3").fadeOut();
+           
+        })
+    })
+</script>
+
+</html>
+
+
+<!-- fadeIn()
+fadeOut()
+fadeToggle()
+fadeTo() -->
+<!-- $("#box1").fadeToggle();
+$("#box2").fadeToggle("slow");
+$("#box3").fadeToggle(3000); -->

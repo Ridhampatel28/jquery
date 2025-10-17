@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Traversing Siblings Example</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="sibling">Sibling 1</p>
+        <p class="sibling">Sibling 2</p>
+        <p class="sibling">Sibling 3</p>
+        <p class="sibling">Sibling 4</p>
+    </div>
+
+    <button id="siblingsBtn">Highlight All Siblings</button>
+    <button id="nextBtn">Highlight Next Sibling</button>
+    <button id="prevBtn">Highlight Previous Sibling</button>
+
+    <script>
+        $(document).ready(function() {
+            $('#siblingsBtn').click(function() {
+                $('.sibling:eq(0)').siblings().toggleClass('highlight');
+            });
+
+            $('#nextBtn').click(function() {
+                $('.sibling:eq(1)').next().toggleClass('highlight');
+            });
+
+            $('#prevBtn').click(function() {
+                $('.sibling:eq(3)').prev().toggleClass('highlight');
+            });
+        });
+    </script>
+</body>
+</html>
+
